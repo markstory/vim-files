@@ -152,12 +152,6 @@ au BufRead,BufNewFile *.twig,*.tpl,*.jinja set ft=htmljinja
 " Map .j2 files as jinja
 au BufRead,BufNewFile *.j2 set ft=jinja
 
-" Map *.coffee to coffee type
-au BufRead,BufNewFile *.coffee set ft=coffee
-
-" Highlight es6 like Javascript
-au BufNewFile,BufRead {*.es6} set ft=javascript
-
 " hbs and mustache files.
 au BufRead,BufNewFile {*.mustache,*.hbs} set ft=mustache
 
