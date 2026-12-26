@@ -184,7 +184,7 @@ au FileType markdown setl textwidth=80 softtabstop=4 shiftwidth=4 tabstop=4 colo
 au FileType {json,css,javascriptreact,typescriptreact,typescript,javascript,mustache,htmljinja,html,lua,dart} setl textwidth=120 softtabstop=2 shiftwidth=2 tabstop=2 colorcolumn=120
 
 " CoffeeScript, Elm, Docker
-au FileType {coffee,elm,dockerfile} setl textwidth=100 softtabstop=2 shiftwidth=2 tabstop=2 colorcolumn=100
+au FileType {elm,dockerfile} setl textwidth=100 softtabstop=2 shiftwidth=2 tabstop=2 colorcolumn=100
 
 " }}}
 
