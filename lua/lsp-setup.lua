@@ -162,6 +162,19 @@ vim.lsp.config('intelephense', {
 vim.lsp.config('rust_analyzer', {
   capabilities = capabilities,
   on_attach = on_attach,
+  settings = {
+    ["rust-analyzer"] = {
+      cargo = {
+        buildScripts = {
+          enable = true,
+        },
+        features = "all",
+      },
+      procMacro = {
+        enable = true,
+      },
+    }
+  }
 })
 -- python
 vim.lsp.config('pyright', {
